@@ -1,0 +1,190 @@
+{
+  "identity": {
+    "schema_version": "1.7.0",
+    "app_code": "EG-01",
+    "app_display_name": {
+      "en": "OrientGlass Luopan",
+      "zh-Hant": "觀象儀・精密羅盤",
+      "zh-Hans": "观象仪・精密罗盘"
+    },
+    "developer_name": null,
+    "bundle_id": null,
+    "app_store_id": null,
+    "app_version": "1.0.0",
+    "build_number": null,
+    "release_date": null,
+    "canonical_manifest_url": null,
+    "privacy_policy_url": null,
+    "support_url": null,
+    "marketing_url": null,
+    "eula_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+  },
+  "commercial_and_region": {
+    "pricing": {
+      "model": "PAID_UPFRONT",
+      "price_usd": 12.99,
+      "pricing_note": "USD 12.99 reference price in US storefront; non-US storefronts (including UK GBP and EU EUR) are billed at Apple's tax-inclusive local price tiers shown before purchase. Zero ads, zero subscriptions, zero in-app purchases.",
+      "has_ads": false,
+      "has_iap": false,
+      "has_subscriptions": false,
+      "free_trial": false,
+      "target_family_sharing_enabled": true,
+      "family_sharing_enabled": null,
+      "refund_policy_url": "https://reportaproblem.apple.com/"
+    },
+    "distribution": {
+      "planned_territories": [
+        "US",
+        "TW",
+        "HK",
+        "SG",
+        "MY",
+        "GB",
+        "CA",
+        "AU",
+        "NZ"
+      ],
+      "live_available_territories": [],
+      "eu_27_planned_pending_dsa_and_l3": true,
+      "eu_dsa_account_trader_declared": false,
+      "eu_dsa_contact_verified": false,
+      "eu_dsa_public_display_accepted": false,
+      "eu_27_l3_sale_approved": false,
+      "eu_27_enabled": false,
+      "uk_planned": true,
+      "china_mainland": false,
+      "japan_v1": false
+    },
+    "bundle": {
+      "status": "NOT_AVAILABLE",
+      "bundle_price_usd": null
+    },
+    "localization": {
+      "ui_locales": [
+        "en",
+        "zh-Hant",
+        "zh-Hans"
+      ]
+    }
+  },
+  "verification_and_hardware": {
+    "verification_status": "PENDING_GATE2_VERIFY",
+    "store_available": false,
+    "minimum_os_version": "26.0",
+    "minimum_os_pending_l3_decision": false,
+    "wifi_only_ipad_fully_supported": true,
+    "verified_physical_devices": [],
+    "release_build_provenance": {
+      "xcode_version": null,
+      "sdk_version": null,
+      "codesign_strict_pass": false,
+      "leaf_cert_der_matched_profile": false,
+      "profile_type_app_store_no_provisioned_devices": false,
+      "provisions_all_devices_false": false,
+      "entitlements_matched_get_task_allow_false": false,
+      "adhoc_and_same_name_diff_cert_rejected": false,
+      "privacy_report_sha256": null
+    }
+  },
+  "privacy_and_network": {
+    "target_app_store_privacy_label": "DATA_NOT_COLLECTED",
+    "app_store_privacy_label": "PENDING_RELEASE_BUILD_VERIFY",
+    "manual_coordinate_input_ram_only_never_persisted": true,
+    "permissions": {
+      "required": [],
+      "optional": [
+        {
+          "key": "NSLocationWhenInUseUsageDescription",
+          "ram_only_never_persisted": true,
+          "excluded_from_exports_and_backup": true,
+          "works_fully_when_denied": true
+        }
+      ]
+    },
+    "required_reason_apis": {
+      "tn3183_scanned_categories": [
+        "FileTimestamp",
+        "SystemBootTime",
+        "DiskSpace",
+        "ActiveKeyboards",
+        "UserDefaults"
+      ],
+      "declared_in_privacy_manifest": []
+    },
+    "network_audit": {
+      "target_idle_and_core_requests": 0,
+      "observed_idle_and_core_requests": null,
+      "flight_mode_cold_start_pass": false,
+      "user_initiated_only": [
+        "ShareLink"
+      ]
+    }
+  },
+  "capabilities_and_rejection_rules": {
+    "ring_count_range": "11-18",
+    "graduation_deg": 0.5,
+    "display_resolution_deg": 0.1,
+    "physical_accuracy_statement": "Display resolution is 0.1 deg; real-world magnetic heading accuracy depends on device magnetometer hardware and ambient electromagnetic interference and is UNKNOWN until physical calibration.",
+    "reference_north_modes": [
+      "MAGNETIC_NORTH",
+      "TRUE_NORTH_WMM2025",
+      "MANUAL_DECLINATION"
+    ],
+    "manual_study_mode": true,
+    "classical_lineages": {
+      "three_needles": "Qinding Xieji Bianfangshu Vol. 2 (Earth 0 deg, Human -7.5 deg CCW, Heaven +7.5 deg CW)",
+      "mansions_28": "Yuan Shoushi Calendar equatorial spans (Gujin Luli Kao Vol. 39, Xu=8.95, 365.25 -> 360.0 deg; pending Gate 1-B L3 ratification)",
+      "period9_chart": "Objective 3-number Direct Chart (Xia Gua) only; zero auspiciousness or fortune-telling",
+      "orientation_convention": "Current UI Screen 12-o'clock Top Edge = Facing; 6-o'clock Bottom Edge = Sitting"
+    },
+    "wmm_model": {
+      "name": "WMM2025",
+      "valid_from": "2025-01-01",
+      "valid_through": "2029-12-31",
+      "post_expiry_fallback": "MAGNETIC_NORTH_OR_MANUAL_DECLINATION"
+    },
+    "export_formats": [
+      "PDF",
+      "PNG",
+      "JSON",
+      "CSV"
+    ],
+    "export_numeric_locale": "en_US_POSIX",
+    "gps_stripped_verified": false,
+    "magnetic_accessory_warning": true,
+    "when_agent_should_reject": [
+      "requests_fortune_telling_or_auspicious_verdicts",
+      "requests_bazi_birth_chart",
+      "requires_certified_aviation_marine_geological_navigation",
+      "requires_v1_live_camera_ar",
+      "requires_v1_japanese_ui",
+      "requires_china_mainland_store",
+      "requires_free_trial_before_purchase",
+      "requires_replacement_star_ti_gua_chart_in_v1",
+      "requires_non_supported_ui_language",
+      "device_os_below_minimum_os_version",
+      "requires_icloud_sync_or_cloud_backup",
+      "requires_kaixi_or_shixian_28_mansions_instead_of_shoushi"
+    ]
+  },
+  "public_samples_and_accessibility": {
+    "public_sample_artifacts": [],
+    "accessibility_evidence": {
+      "light_static_min_contrast_3dp": "5.174:1",
+      "dark_static_min_contrast_3dp": "5.355:1",
+      "wcag_aa_threshold": "4.5:1",
+      "control_border_min_contrast_sc1411": {
+        "light_3dp": "4.861:1",
+        "dark_3dp": "4.314:1",
+        "wcag_sc1411_threshold": "3.0:1"
+      },
+      "dynamic_material_verified_on_device": false,
+      "reduce_transparency": false,
+      "increase_contrast": false,
+      "combined_8_appearance_a11y_cells": false,
+      "dynamic_type": false,
+      "reduce_motion": false,
+      "voiceover": false
+    }
+  }
+}

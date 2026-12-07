@@ -1,0 +1,40 @@
+{
+  "artifact_kind": "EG01_GOLDEN_VECTORS_SUMMARY",
+  "classical_table_sizes": {
+    "earth_dragons_72": 72,
+    "fenjin_120": 120,
+    "mansions_28_shoushi": 28,
+    "stations_12": 12,
+    "toudi_60": 60
+  },
+  "generated_at_utc": "2026-12-07T00:00:00Z",
+  "policy_notes": [
+    "en_US_POSIX (ASCII '.' decimal separator mandatory in all JSON/CSV exports)",
+    "UI and human-readable exports convert Ring-6 classical mid-slot gaps into 'Mid-Slot Gap (<stem>)' rather than raw sentinel strings.",
+    "Physical hardware verification (iPhone + physical iPad) remains PENDING_REAL_DEVICE_VERIFY before Gate 2-B."
+  ],
+  "source_golden_vectors": {
+    "file": "docs/eg01/EG01-GOLDEN-TEST-VECTORS.json",
+    "generated_date": "2026-12-07",
+    "schema_version": "1.6.0",
+    "sha256": "c332065b5b97b16bdf7e4292e0932b3a5a7f606c21919a3efdbe00c2b12f3955",
+    "target_package": "OGCompassCore"
+  },
+  "vector_counts": {
+    "dial_boundary_vectors": 26,
+    "magnetic_anomaly_state_machine_vectors": 21,
+    "magnetic_stabilizer_sequence_vectors": 7,
+    "period9_direct_chart_vectors": 8,
+    "reference_north_conversion_vectors": 4,
+    "solar_azimuth_vectors": 4,
+    "solar_term_2026_utc_vectors": 2,
+    "wmm2025_official_and_expiry_vectors": 13
+  },
+  "verified_local_offline_suites": {
+    "eg01_app_simulator_tests": "8/8 passed (3 suites, iPhone 17 Pro iOS 26.4)",
+    "og_compass_core_swift_testing": "20/20 passed (5 suites)",
+    "og_design_system_swift_testing": "10/10 passed (3 suites)",
+    "ring_glossary_bundle_v1": "18 rings (11 default + 7 optional), 219 objective terms",
+    "status": "PENDING_REAL_DEVICE_VERIFY"
+  }
+}
