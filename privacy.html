@@ -9,35 +9,35 @@
 </head>
 <body>
   <div class="wrap">
+    <div class="eyebrow">REDROCK · CALIBRE EG-01 · PRIVACY MANIFESTO</div>
     <div class="banner">
       <strong>Privacy Summary: DATA NOT COLLECTED</strong> · <a href="./index.html">Home</a> · <a href="./support.html">Support</a> · <a href="./agent-manifest.json">Manifest</a>
     </div>
 
     <header>
       <h1>Privacy Policy — RedRock Luopan (紅岩・精密羅盤)</h1>
-      <p>Effective for RedRock Luopan v1.0.0 (<code>cn.chunfu.orientglass.luopan</code>, iOS 26.0+ / iPadOS 26.0+, 6 UI locales: English, 繁體中文, 简体中文, 日本語, 한국어, Tiếng Việt). Zero analytics, zero ad SDKs, zero accounts, zero cloud servers.</p>
+      <p>Effective for RedRock Luopan v1.0.0 (<code>cn.chunfu.orientglass.luopan</code> &amp; <code>watchkitapp</code> companion on iOS / iPadOS / watchOS 26.0+ across 6 locales: English, 繁體中文, 简体中文, 日本語, 한국어, Tiếng Việt). Zero analytics, zero ad SDKs, zero accounts, zero cloud servers.</p>
     </header>
 
     <section class="card">
       <h2>1. Data Collection Declaration</h2>
-      <p>RedRock Luopan collects <strong>no personal data, usage telemetry, identifiers, diagnostics, or location history</strong> (<code>target_app_store_privacy_label: DATA_NOT_COLLECTED</code>). Core compass, 18-ring lookup, Period 9 numeric matrix, glossary, WMM2025 geomagnetic table, and JPL DE440 solar ephemeris execute 100% locally on your device with zero network requests.</p>
+      <p>RedRock Luopan (iPhone, iPhone Duo, iPad, and Apple Watch) collects <strong>no personal data, usage telemetry, identifiers, diagnostics, or location history</strong> (<code>target_app_store_privacy_label: DATA_NOT_COLLECTED</code>). Core compass, 18-ring lookup, Period 9 numeric matrix, glossary, WMM2025 geomagnetic table, and JPL DE440 solar ephemeris execute 100% locally on device with zero network requests.</p>
     </section>
 
     <section class="card">
       <h2>2. Optional When-In-Use Location &amp; RAM-Only Coordinates</h2>
       <ul>
         <li>Location permission (<code>NSLocationWhenInUseUsageDescription</code>) is strictly <strong>optional</strong>. When denied or unavailable (Wi-Fi iPads), all compass readings, offline city lookups, manual declination, and Manual Study Mode operate fully.</li>
-        <li>Optional coordinates from CoreLocation or our custom no-learn SwiftUI keypad stay strictly inside volatile memory (<code>EphemeralCoordinateContext</code>) solely to evaluate NOAA WMM2025 magnetic declination and solar azimuth.</li>
-        <li>RAM coordinates are automatically wiped whenever the app enters the background (<code>scenePhase == .background</code>) or when you tap Wipe RAM. Coordinates are <strong>never</strong> written to disk, device backups, filenames, JSON/CSV archives, PDF reports, or PNG image EXIF/tEXt chunks.</li>
-        <li>A client-side coordinate guard blocks saving or exporting observer notes (<code>user_note</code>) that appear to contain geographic coordinates.</li>
+        <li>Optional coordinates stay strictly inside volatile memory (<code>EphemeralCoordinateContext</code>) solely to evaluate NOAA WMM2025 magnetic declination and solar azimuth.</li>
+        <li>RAM coordinates are automatically wiped whenever the app enters the background (<code>scenePhase == .background</code>) or when you tap Wipe RAM, and are <strong>never</strong> written to disk, device backups, JSON/CSV archives, PDF reports, or PNG image EXIF/tEXt chunks.</li>
       </ul>
     </section>
 
     <section class="card">
       <h2>3. System APIs &amp; Third-Party Access (Apple TN3183 &amp; Photos)</h2>
       <ul>
-        <li><code>PrivacyInfo.xcprivacy</code> declares zero tracking domains, zero collected data types, and zero TN3183 Required Reason APIs (<code>UserDefaults</code> is not used; settings live solely in a local JSON file under Application Support).</li>
-        <li>Exports use system <code>ShareLink</code> initiated solely by you. The app requests zero Photo Library (<code>PHPhotoLibrary</code>), Camera, Contacts, Microphone, or Always Location permissions.</li>
+        <li>Both iOS/iPadOS and watchOS <code>PrivacyInfo.xcprivacy</code> files declare zero tracking domains, zero collected data types, and zero TN3183 Required Reason APIs (<code>UserDefaults</code> is not used).</li>
+        <li>Exports use system <code>ShareLink</code> initiated solely by you. Zero Photo Library (<code>PHPhotoLibrary</code>), Camera, Contacts, Microphone, or Always Location permissions are requested.</li>
       </ul>
     </section>
 
