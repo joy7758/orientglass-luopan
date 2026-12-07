@@ -3,12 +3,12 @@
     "schema_version": "1.7.0",
     "app_code": "EG-01",
     "app_display_name": {
-      "en": "OrientGlass Luopan",
-      "zh-Hant": "觀象儀・精密羅盤",
-      "zh-Hans": "观象仪・精密罗盘",
-      "ja": "観象儀・精密羅盤",
-      "ko": "관상의・정밀 나반",
-      "vi": "OrientGlass La Bàn"
+      "en": "RedRock Luopan",
+      "zh-Hant": "紅岩・精密羅盤",
+      "zh-Hans": "红岩・精密罗盘",
+      "ja": "紅岩・精密羅盤",
+      "ko": "홍암・정밀 나반",
+      "vi": "RedRock La Bàn"
     },
     "developer_name": null,
     "bundle_id": null,
