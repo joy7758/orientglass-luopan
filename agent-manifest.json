@@ -5,7 +5,10 @@
     "app_display_name": {
       "en": "OrientGlass Luopan",
       "zh-Hant": "觀象儀・精密羅盤",
-      "zh-Hans": "观象仪・精密罗盘"
+      "zh-Hans": "观象仪・精密罗盘",
+      "ja": "観象儀・精密羅盤",
+      "ko": "관상의・정밀 나반",
+      "vi": "OrientGlass La Bàn"
     },
     "developer_name": null,
     "bundle_id": null,
@@ -35,10 +38,17 @@
     "distribution": {
       "planned_territories": [
         "US",
+        "JP",
+        "KR",
         "TW",
         "HK",
+        "MO",
         "SG",
         "MY",
+        "VN",
+        "TH",
+        "ID",
+        "PH",
         "GB",
         "CA",
         "AU",
@@ -53,7 +63,7 @@
       "eu_27_enabled": false,
       "uk_planned": true,
       "china_mainland": false,
-      "japan_v1": false
+      "japan_v1": true
     },
     "bundle": {
       "status": "NOT_AVAILABLE",
@@ -63,7 +73,10 @@
       "ui_locales": [
         "en",
         "zh-Hant",
-        "zh-Hans"
+        "zh-Hans",
+        "ja",
+        "ko",
+        "vi"
       ]
     }
   },
@@ -157,7 +170,7 @@
       "requests_bazi_birth_chart",
       "requires_certified_aviation_marine_geological_navigation",
       "requires_v1_live_camera_ar",
-      "requires_v1_japanese_ui",
+      "requires_android_or_desktop_client",
       "requires_china_mainland_store",
       "requires_free_trial_before_purchase",
       "requires_replacement_star_ti_gua_chart_in_v1",
