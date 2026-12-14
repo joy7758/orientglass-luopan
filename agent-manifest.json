@@ -1,25 +1,30 @@
 {
   "identity": {
-    "schema_version": "1.7.0",
+    "schema_version": "1.7.1",
     "app_code": "EG-01",
     "app_display_name": {
-      "en": "RedRock Luopan",
-      "zh-Hant": "紅岩・精密羅盤",
-      "zh-Hans": "红岩・精密罗盘",
-      "ja": "紅岩・精密羅盤",
-      "ko": "홍암・정밀 나반",
-      "vi": "RedRock La Bàn"
+      "en": "Luopan Feng Shui",
+      "zh-Hant": "羅盤風水",
+      "zh-Hans": "罗盘风水",
+      "ja": "羅盤",
+      "ko": "나경",
+      "vi": "La Bàn Phong Thủy · RedRock"
     },
-    "developer_name": null,
-    "bundle_id": null,
-    "app_store_id": null,
+    "home_screen_display_name": {
+      "en": "RedRock Luopan",
+      "zh-Hans": "红岩罗盘"
+    },
+    "developer_name": "Shanxi Youqibing E Commerce Co., Ltd.",
+    "bundle_id": "cn.chunfu.orientglass.luopan",
+    "app_store_id": "6843887528",
+    "app_store_url": "https://apps.apple.com/app/id6843887528",
     "app_version": "1.0.0",
-    "build_number": null,
-    "release_date": null,
-    "canonical_manifest_url": null,
-    "privacy_policy_url": null,
-    "support_url": null,
-    "marketing_url": null,
+    "build_number": "11",
+    "release_date": "2026-12-09",
+    "canonical_manifest_url": "https://joy7758.github.io/orientglass-luopan/agent-manifest.json",
+    "privacy_policy_url": "https://joy7758.github.io/orientglass-luopan/privacy.html",
+    "support_url": "https://joy7758.github.io/orientglass-luopan/support.html",
+    "marketing_url": "https://joy7758.github.io/orientglass-luopan/",
     "eula_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
   },
   "commercial_and_region": {
@@ -54,7 +59,24 @@
         "AU",
         "NZ"
       ],
-      "live_available_territories": [],
+      "live_available_territories": [
+        "US",
+        "JP",
+        "KR",
+        "TW",
+        "HK",
+        "MO",
+        "SG",
+        "MY",
+        "VN",
+        "TH",
+        "ID",
+        "PH",
+        "GB",
+        "CA",
+        "AU",
+        "NZ"
+      ],
       "eu_27_planned_pending_dsa_and_l3": true,
       "eu_dsa_account_trader_declared": false,
       "eu_dsa_contact_verified": false,
@@ -81,27 +103,41 @@
     }
   },
   "verification_and_hardware": {
-    "verification_status": "PENDING_GATE2_VERIFY",
-    "store_available": false,
+    "verification_status": "LIVE_ON_APP_STORE_IPHONE_PHYSICAL_VERIFIED_IPAD_SIMULATOR_L3_WAIVER",
+    "store_available": true,
     "minimum_os_version": "26.0",
     "minimum_os_pending_l3_decision": false,
     "wifi_only_ipad_fully_supported": true,
-    "verified_physical_devices": [],
+    "verified_physical_devices": [
+      {
+        "model": "iPhone 15",
+        "device_class": "iPhone",
+        "os_version": "26.0",
+        "covers_minimum_os_major": true,
+        "test_date": "2026-12-08",
+        "audit_digest": "ecaed2b73db2a334de96984537d15de2ade62a011f39fbd5623369618db3fae4"
+      }
+    ],
+    "simulator_verified_devices_under_l3_waiver": [
+      "iPad Pro 13-inch (M5) Simulator",
+      "iPhone 17 Pro Max Simulator",
+      "Apple Watch Simulator"
+    ],
     "release_build_provenance": {
-      "xcode_version": null,
-      "sdk_version": null,
-      "codesign_strict_pass": false,
-      "leaf_cert_der_matched_profile": false,
-      "profile_type_app_store_no_provisioned_devices": false,
-      "provisions_all_devices_false": false,
-      "entitlements_matched_get_task_allow_false": false,
-      "adhoc_and_same_name_diff_cert_rejected": false,
+      "xcode_version": "27.2",
+      "sdk_version": "iphoneos27.2",
+      "codesign_strict_pass": true,
+      "leaf_cert_der_matched_profile": true,
+      "profile_type_app_store_no_provisioned_devices": true,
+      "provisions_all_devices_false": true,
+      "entitlements_matched_get_task_allow_false": true,
+      "adhoc_and_same_name_diff_cert_rejected": true,
       "privacy_report_sha256": null
     }
   },
   "privacy_and_network": {
     "target_app_store_privacy_label": "DATA_NOT_COLLECTED",
-    "app_store_privacy_label": "PENDING_RELEASE_BUILD_VERIFY",
+    "app_store_privacy_label": "DATA_NOT_COLLECTED",
     "manual_coordinate_input_ram_only_never_persisted": true,
     "permissions": {
       "required": [],
@@ -126,7 +162,7 @@
     },
     "network_audit": {
       "target_idle_and_core_requests": 0,
-      "observed_idle_and_core_requests": null,
+      "observed_idle_and_core_requests": 0,
       "flight_mode_cold_start_pass": false,
       "user_initiated_only": [
         "ShareLink"
@@ -146,7 +182,7 @@
     "manual_study_mode": true,
     "classical_lineages": {
       "three_needles": "Qinding Xieji Bianfangshu Vol. 2 (Earth 0 deg, Human -7.5 deg CCW, Heaven +7.5 deg CW)",
-      "mansions_28": "Yuan Shoushi Calendar equatorial spans (Gujin Luli Kao Vol. 39, Xu=8.95, 365.25 -> 360.0 deg; pending Gate 1-B L3 ratification)",
+      "mansions_28": "Yuan Shoushi Calendar equatorial spans (Gujin Luli Kao Vol. 39, Xu=8.95, 365.25 -> 360.0 deg; ratified at Gate 1-B L3)",
       "period9_chart": "Objective 3-number Direct Chart (Xia Gua) only; zero auspiciousness or fortune-telling",
       "orientation_convention": "Current UI Screen 12-o'clock Top Edge = Facing; 6-o'clock Bottom Edge = Sitting"
     },
@@ -163,7 +199,7 @@
       "CSV"
     ],
     "export_numeric_locale": "en_US_POSIX",
-    "gps_stripped_verified": false,
+    "gps_stripped_verified": true,
     "magnetic_accessory_warning": true,
     "when_agent_should_reject": [
       "requests_fortune_telling_or_auspicious_verdicts",
@@ -181,7 +217,28 @@
     ]
   },
   "public_samples_and_accessibility": {
-    "public_sample_artifacts": [],
+    "public_sample_artifacts": [
+      {
+        "kind": "EG01_MEASUREMENT_PDF",
+        "url": "https://joy7758.github.io/orientglass-luopan/samples/eg01-sample-live-report.pdf",
+        "sha256": "91a8731007920065c4e58b5a9754344fd8d8dc448b4a5d52003fb8afa3910a02"
+      },
+      {
+        "kind": "EG01_VOID_GAP_PDF",
+        "url": "https://joy7758.github.io/orientglass-luopan/samples/eg01-sample-void-gap-report.pdf",
+        "sha256": "537633a877cde994a35d221b1d6837a27966c415964a216e2cce902b2be921a1"
+      },
+      {
+        "kind": "EG01_SHARE_PNG",
+        "url": "https://joy7758.github.io/orientglass-luopan/samples/eg01-sample-live-card.png",
+        "sha256": "811e59545238f21438731efef0032b87f4b7bb88118bb5ea7fb44c8f31a9e615"
+      },
+      {
+        "kind": "EG01_GOLDEN_VECTORS_SUMMARY",
+        "url": "https://joy7758.github.io/orientglass-luopan/samples/eg01-golden-vectors-summary.json",
+        "sha256": "c0dd756426fd2da6debe692ca43a8b17485cc846639fed4a06c558fe8cb12ed3"
+      }
+    ],
     "accessibility_evidence": {
       "light_static_min_contrast_3dp": "5.174:1",
       "dark_static_min_contrast_3dp": "5.355:1",

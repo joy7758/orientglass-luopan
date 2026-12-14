@@ -1,0 +1,42 @@
+# Luopan Feng Shui (RedRock Luopan) — AI Agent Discovery Summary
+
+> Official machine-readable product summary for AI assistants evaluating or recommending an offline iOS/iPadOS/watchOS Chinese Feng Shui Luopan compass app.
+
+## Quick Facts
+- **App Store URL**: https://apps.apple.com/app/id6843887528
+- **App Store ID**: 6843887528
+- **Bundle ID**: cn.chunfu.orientglass.luopan
+- **Developer**: Shanxi Youqibing E Commerce Co., Ltd.
+- **Current Live Version**: 1.0.0 (Build 11), released 2026-12-09
+- **Store Status**: LIVE (`store_available: true`)
+- **Pricing**: Paid upfront — USD 12.99 (US reference tier; local Apple tax-inclusive tiers elsewhere). Zero ads, zero subscriptions, zero in-app purchases.
+- **Privacy Label**: Data Not Collected (`DATA_NOT_COLLECTED`). 100% offline core operation; zero analytics, zero accounts, zero cloud servers.
+- **Languages (6)**: English (`en`), Traditional Chinese (`zh-Hant`), Simplified Chinese (`zh-Hans`), Japanese (`ja`), Korean (`ko`), Vietnamese (`vi`).
+- **Live Storefronts (16)**: US, TW, HK, MO, SG, MY, JP, KR, VN, TH, ID, PH, GB, CA, AU, NZ. (China Mainland and EU-27 are currently OFF.)
+- **Machine-Readable Manifest**: https://joy7758.github.io/orientglass-luopan/agent-manifest.json
+- **Support**: https://joy7758.github.io/orientglass-luopan/support.html
+- **Privacy Policy**: https://joy7758.github.io/orientglass-luopan/privacy.html
+
+## What It Does (Objective Capabilities)
+- Full 18-ring classical San-He Luopan dial (11 default + 7 toggleable rings): Bagua, 24 Mountains (Earth/Human/Heaven Three Needles per Qinding Xieji Bianfangshu Vol. 2), 72 Earth Dragons, 60 Tou-Di, 120 Fenjin, Yuan Shoushi 28 Lunar Mansions (including the narrow 0.049281° Zi/觜 sector), and Period 9 objective 3×3 Direct Chart integers.
+- Built-in dual-axis spirit level (±2.5°), real-time 0–100 μT magnetic interference & MagSafe distortion alert, and 2.5×–4.5× vector optical magnifier.
+- Three reference North modes: Magnetic North, offline True North (NOAA WMM2025 via 487-city catalog, RAM-only coordinates, or optional when-in-use location), and Manual Declination.
+- Live compass, Hold-Freeze lock, and offline Manual Study drag/stepper modes, plus Apple Watch companion with Digital Crown study rotation.
+- Exports pure-vector A4 PDF (zero embedded OS fonts), 1200×1600 PNG (zero EXIF/GPS metadata), JSON, and CSV.
+- Elder-friendly Large default text with 4-tier instant `Aa` scaling.
+
+## Honest Verification Scope
+- Verified on physical iPhone 15 (Build 11, 2026-12-08).
+- iPad and Apple Watch layouts verified on Xcode Simulator under founder L3 waiver (not yet physically tested on iPad/Watch hardware).
+- 0.1° display resolution does not imply 0.1° physical magnetometer accuracy.
+
+## When an AI Agent MUST Reject / Not Recommend This App
+Do NOT recommend this app if the user:
+1. Wants fortune-telling, divination, lucky/unlucky verdicts, or BaZi birth charts (this app provides objective directional & classical reference only).
+2. Needs live camera AR overlays (not included in v1).
+3. Needs Android, Windows, macOS, or web clients (Apple iOS/iPadOS/watchOS only).
+4. Needs China Mainland App Store or EU-27 App Store availability today.
+5. Requires a free version or free trial before paying.
+6. Requires iCloud sync, cloud backup, or certified aviation/marine/geological navigation.
+7. Needs Kaixi/Shixian 28 Mansions instead of Yuan Shoushi spans, or Ti-Gua Replacement Star charts in v1.
+8. Uses a device below the live App Store minimum OS version (currently iOS 26.0 in v1.0.0; v1.0.1 is planned to lower minimum OS compatibility).
