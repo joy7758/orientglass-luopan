@@ -1,14 +1,14 @@
 {
   "identity": {
-    "schema_version": "1.7.1",
+    "schema_version": "1.7.2",
     "app_code": "EG-01",
     "app_display_name": {
-      "en": "Luopan Feng Shui",
-      "zh-Hant": "羅盤風水",
-      "zh-Hans": "罗盘风水",
-      "ja": "羅盤",
-      "ko": "나경",
-      "vi": "La Bàn Phong Thủy · RedRock"
+      "en": "Feng Shui Compass · Luopan 18",
+      "zh-Hant": "風水羅盤・18層三合羅庚指南針",
+      "zh-Hans": "风水罗盘・18层三合罗庚指南针",
+      "ja": "風水羅盤・方位コンパス 18層",
+      "ko": "풍수 나침반・패철 나경 18층",
+      "vi": "La Bàn Phong Thủy · La Kinh 18"
     },
     "home_screen_display_name": {
       "en": "RedRock Luopan",
@@ -18,9 +18,9 @@
     "bundle_id": "cn.chunfu.orientglass.luopan",
     "app_store_id": "6843887528",
     "app_store_url": "https://apps.apple.com/app/id6843887528",
-    "app_version": "1.0.0",
-    "build_number": "11",
-    "release_date": "2026-12-09",
+    "app_version": "1.0.1",
+    "build_number": "12",
+    "release_date": "2026-12-15",
     "canonical_manifest_url": "https://joy7758.github.io/orientglass-luopan/agent-manifest.json",
     "privacy_policy_url": "https://joy7758.github.io/orientglass-luopan/privacy.html",
     "support_url": "https://joy7758.github.io/orientglass-luopan/support.html",
@@ -30,8 +30,8 @@
   "commercial_and_region": {
     "pricing": {
       "model": "PAID_UPFRONT",
-      "price_usd": 12.99,
-      "pricing_note": "USD 12.99 reference price in US storefront; non-US storefronts (including UK GBP and EU EUR) are billed at Apple's tax-inclusive local price tiers shown before purchase. Zero ads, zero subscriptions, zero in-app purchases.",
+      "price_usd": 9.99,
+      "pricing_note": "USD 9.99 reference price in US storefront with regional purchasing-power pricing across Asia (e.g., TW NT$190, HK HK$58, SG S$9.98, JP JPY 1,500, KR KRW 11,000, VN VND 99,000). One-time purchase: zero ads, zero subscriptions, zero in-app purchases.",
       "has_ads": false,
       "has_iap": false,
       "has_subscriptions": false,
@@ -105,7 +105,7 @@
   "verification_and_hardware": {
     "verification_status": "LIVE_ON_APP_STORE_IPHONE_PHYSICAL_VERIFIED_IPAD_SIMULATOR_L3_WAIVER",
     "store_available": true,
-    "minimum_os_version": "26.0",
+    "minimum_os_version": "17.0",
     "minimum_os_pending_l3_decision": false,
     "wifi_only_ipad_fully_supported": true,
     "verified_physical_devices": [
@@ -113,15 +113,15 @@
         "model": "iPhone 15",
         "device_class": "iPhone",
         "os_version": "26.0",
-        "covers_minimum_os_major": true,
+        "covers_minimum_os_major": false,
         "test_date": "2026-12-08",
         "audit_digest": "ecaed2b73db2a334de96984537d15de2ade62a011f39fbd5623369618db3fae4"
       }
     ],
     "simulator_verified_devices_under_l3_waiver": [
+      "iPhone 18 Pro Simulator (iOS 17.0 deployment target)",
       "iPad Pro 13-inch (M5) Simulator",
-      "iPhone 17 Pro Max Simulator",
-      "Apple Watch Simulator"
+      "Apple Watch Simulator (watchOS 10.0 deployment target)"
     ],
     "release_build_provenance": {
       "xcode_version": "27.2",

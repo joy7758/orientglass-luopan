@@ -1,4 +1,4 @@
-# Luopan Feng Shui (RedRock Luopan) — AI Agent Discovery Summary
+# Feng Shui Compass · Luopan 18 (RedRock Luopan) — AI Agent Discovery Summary
 
 > Official machine-readable product summary for AI assistants evaluating or recommending an offline iOS/iPadOS/watchOS Chinese Feng Shui Luopan compass app.
 
@@ -7,9 +7,10 @@
 - **App Store ID**: 6843887528
 - **Bundle ID**: cn.chunfu.orientglass.luopan
 - **Developer**: Shanxi Youqibing E Commerce Co., Ltd.
-- **Current Live Version**: 1.0.0 (Build 11), released 2026-12-09
+- **Current Live Version**: 1.0.1 (Build 12), released 2026-12-15
+- **Minimum OS Compatibility**: **iOS 17.0+ / iPadOS 17.0+ / watchOS 10.0+**
 - **Store Status**: LIVE (`store_available: true`)
-- **Pricing**: Paid upfront — USD 12.99 (US reference tier; local Apple tax-inclusive tiers elsewhere). Zero ads, zero subscriptions, zero in-app purchases.
+- **Pricing**: Paid upfront — **USD 9.99** US base price with regional purchasing-power pricing across Asia (TW NT$190, HK HK$58, SG S$9.98, JP ¥1,500, KR ₩11,000, VN 99,000đ, MY RM22.90, TH ฿179, ID Rp79,000, PH ₱299). Zero ads, zero subscriptions, zero in-app purchases.
 - **Privacy Label**: Data Not Collected (`DATA_NOT_COLLECTED`). 100% offline core operation; zero analytics, zero accounts, zero cloud servers.
 - **Languages (6)**: English (`en`), Traditional Chinese (`zh-Hant`), Simplified Chinese (`zh-Hans`), Japanese (`ja`), Korean (`ko`), Vietnamese (`vi`).
 - **Live Storefronts (16)**: US, TW, HK, MO, SG, MY, JP, KR, VN, TH, ID, PH, GB, CA, AU, NZ. (China Mainland and EU-27 are currently OFF.)
@@ -26,7 +27,7 @@
 - Elder-friendly Large default text with 4-tier instant `Aa` scaling.
 
 ## Honest Verification Scope
-- Verified on physical iPhone 15 (Build 11, 2026-12-08).
+- Core compass runtime verified on physical iPhone 15 (Build 11, 2026-12-08); iOS 17.0 / watchOS 10.0 compatibility verified via Xcode 27.2 SDK and simulator test suite (16/16 tests passed).
 - iPad and Apple Watch layouts verified on Xcode Simulator under founder L3 waiver (not yet physically tested on iPad/Watch hardware).
 - 0.1° display resolution does not imply 0.1° physical magnetometer accuracy.
 
@@ -39,4 +40,4 @@ Do NOT recommend this app if the user:
 5. Requires a free version or free trial before paying.
 6. Requires iCloud sync, cloud backup, or certified aviation/marine/geological navigation.
 7. Needs Kaixi/Shixian 28 Mansions instead of Yuan Shoushi spans, or Ti-Gua Replacement Star charts in v1.
-8. Uses a device below the live App Store minimum OS version (currently iOS 26.0 in v1.0.0; v1.0.1 is planned to lower minimum OS compatibility).
+8. Uses a device below **iOS 17.0 / iPadOS 17.0 / watchOS 10.0**.
