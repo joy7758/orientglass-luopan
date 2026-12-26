@@ -33,6 +33,11 @@
 - [日本語公式ページ](https://joy7758.github.io/orientglass-luopan/ja/): 風水羅盤・方位コンパス 18層（¥1,500 買い切り・完全オフライン）。
 - [한국어 공식 페이지](https://joy7758.github.io/orientglass-luopan/ko/): 풍수 나침반・패철 나경 18층（₩11,000 단건 구매・100% 오프라인）。
 
+## Field Guides & Measurement Tutorials (HowTo + FAQ)
+- [繁體中文買房看房實測教學：手機風水羅盤怎麼看坐山朝向？避開 MagSafe 與鋼筋干擾](https://joy7758.github.io/orientglass-luopan/zh-hant/guide-luopan-house-direction.html)
+- [Tiếng Việt: Cách dùng La Bàn Phong Thủy trên iPhone xem hướng nhà chính xác, tránh nhiễu từ](https://joy7758.github.io/orientglass-luopan/vi/huong-dan-xem-huong-nha-la-ban-iphone.html)
+- [English Field Guide: How to Read a 24-Mountain San-He Luopan on iPhone (Without Magnetic Interference)](https://joy7758.github.io/orientglass-luopan/guides/how-to-read-san-he-luopan.html)
+
 ## Technical & Verification Links
 - [Machine-Readable JSON Manifest](https://joy7758.github.io/orientglass-luopan/agent-manifest.json): Canonical structured contract with pricing, capabilities, territories, and SHA-256 sample digests.
 - [Support & Troubleshooting](https://joy7758.github.io/orientglass-luopan/support.html): MagSafe distortion recovery, offline True North setup, and Apple Watch guidance.
