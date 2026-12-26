@@ -317,6 +317,159 @@ li.step-item p {
   color: var(--muted);
 }
 
+.calc-controls {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.calc-label {
+  font-weight: 600;
+  color: var(--gold);
+  font-size: 0.94rem;
+}
+
+.calc-input-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.calc-input-row input[type="number"] {
+  width: 132px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-elevated);
+  color: var(--ink);
+  font-size: 1.15rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.calc-input-row input[type="range"] {
+  flex: 1 1 220px;
+  min-height: 44px;
+  accent-color: var(--vermilion);
+}
+
+.preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.preset-label {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.preset-btn {
+  min-height: 38px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  color: var(--ink);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.preset-btn:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.calc-val {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.p9-heading {
+  margin: 18px 0 10px;
+  font-size: 0.95rem;
+  color: var(--gold);
+}
+
+.p9-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.p9-cell {
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 10px;
+  text-align: center;
+}
+
+.p9-center {
+  border-color: var(--gold);
+}
+
+.p9-title {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.p9-stars {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  font-size: 1.35rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.p9-m {
+  color: var(--vermilion);
+}
+
+.p9-f {
+  color: var(--ink);
+}
+
+.p9-base {
+  margin-top: 4px;
+  font-size: 0.84rem;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+.luopan-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.luopan-table th,
+.luopan-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.luopan-table th {
+  color: var(--gold);
+  font-weight: 700;
+  background: var(--surface-elevated);
+}
+
 details {
   border: 1px solid var(--border);
   border-radius: 12px;
