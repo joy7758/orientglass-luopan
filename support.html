@@ -3,53 +3,138 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support — RedRock Luopan (紅岩・精密羅盤)</title>
+  <title>Support &amp; Troubleshooting — Feng Shui Compass · Luopan 18</title>
+  <meta name="description" content="Official support guide for Feng Shui Compass · Luopan 18 (v1.0.2): MagSafe interference recovery, offline True North setup, Wi-Fi iPad &amp; Apple Watch usage, PDF exports, and Apple billing.">
+  <meta name="apple-itunes-app" content="app-id=6843887528">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#08090c">
+  <link rel="canonical" href="https://joy7758.github.io/orientglass-luopan/support.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RedRock Luopan">
+  <meta property="og:title" content="Support &amp; Troubleshooting — Feng Shui Compass · Luopan 18">
+  <meta property="og:description" content="MagSafe distortion alerts, offline True North, Live/Hold/Study modes, pure-vector PDF exports, and billing help for iPhone, iPad, and Apple Watch.">
+  <meta property="og:url" content="https://joy7758.github.io/orientglass-luopan/support.html">
+  <meta property="og:image" content="https://joy7758.github.io/orientglass-luopan/assets/og-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Support — Feng Shui Compass · Luopan 18">
+  <meta name="twitter:description" content="Official troubleshooting &amp; user guide for RedRock Luopan v1.0.2.">
+  <meta name="twitter:image" content="https://joy7758.github.io/orientglass-luopan/assets/og-en.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
   <link rel="stylesheet" href="./styles.css">
   <link rel="alternate" type="application/json" href="./agent-manifest.json">
+  <link rel="alternate" type="text/plain" href="./llms.txt">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why did the magnetic interference alert turn red?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone MagSafe accessories, magnetic cases, Apple Pencil attachments, speakers, or steel beams can create strong localized fields above 65 microtesla or rapid fluctuation. Remove magnetic accessories, step away from steel structures, and move the device gently in a figure-8 until nominal status returns."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do Magnetic North, True North, and Manual Declination work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Magnetic North requires zero permissions. Offline True North uses the bundled NOAA WMM2025 geomagnetic table (2025 to 2029) together with a built-in 487-city catalog, RAM-only manual coordinates, or optional when-in-use location. Manual Declination lets you enter any known local declination offset."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I request a billing invoice or refund?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All App Store purchases, receipts, and refunds are handled directly by Apple at https://reportaproblem.apple.com/."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "RedRock Luopan",
+          "item": "https://joy7758.github.io/orientglass-luopan/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Support",
+          "item": "https://joy7758.github.io/orientglass-luopan/support.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <div class="wrap">
-    <div class="eyebrow">REDROCK · CALIBRE EG-01 · TECHNICAL SUPPORT</div>
-    <div class="banner">
-      <strong>Support &amp; Troubleshooting · RedRock Luopan v1.0.0</strong> — <a href="./index.html">Product Overview</a> · <a href="./privacy.html">Privacy Policy</a> · <a href="./agent-manifest.json">Machine-Readable Manifest</a>
-    </div>
-
+    <nav class="lang-bar" aria-label="Language">
+      <a href="./index.html" hreflang="en">English</a>
+      <a href="./zh-hant/index.html" hreflang="zh-Hant">繁體中文</a>
+      <a href="./vi/index.html" hreflang="vi">Tiếng Việt</a>
+      <a href="./zh-hans/index.html" hreflang="zh-Hans">简体中文</a>
+      <a href="./ja/index.html" hreflang="ja">日本語</a>
+      <a href="./ko/index.html" hreflang="ko">한국어</a>
+    </nav>
     <header>
-      <h1>RedRock Luopan Support · 紅岩・精密羅盤 技術支援與操作指南</h1>
-      <p>100% offline across iPhone, iPhone Duo, iPad, and Apple Watch. Switch between English, 繁體中文, 简体中文, 日本語, 한국어, and Tiếng Việt inside Settings, toggle quick <code>Aa</code> text scaling, tap the <code>L·H·S</code> subdial or Study pill, or rotate the Apple Watch Digital Crown in Study mode.</p>
+      <div class="eyebrow">REDROCK LUOPAN · v1.0.2 · TECHNICAL SUPPORT</div>
+      <h1>Support &amp; User Guide · <span lang="zh-Hant">技術支援與操作指南</span></h1>
+      <p>100% offline across iPhone, iPad (iOS/iPadOS 17.0+), and Apple Watch (watchOS 10.0+). Switch between English, <span lang="zh-Hant">繁體中文</span>, <span lang="zh-Hans">简体中文</span>, <span lang="ja">日本語</span>, <span lang="ko">한국어</span>, and <span lang="vi">Tiếng Việt</span> inside Settings, tap <code>Aa</code> to resize text instantly, switch between Live, Hold, and Manual Study modes, or turn the Apple Watch Digital Crown in Study mode.</p>
+      <nav class="actions" aria-label="Primary">
+        <a class="pill primary" href="https://apps.apple.com/app/id6843887528">Download on App Store</a>
+        <a class="pill" href="./index.html">Product Overview</a>
+        <a class="pill" href="./privacy.html">Privacy Policy</a>
+        <a class="pill" href="./agent-manifest.json">AI Manifest (JSON)</a>
+        <a class="pill" href="./llms.txt">llms.txt</a>
+      </nav>
     </header>
 
-    <section class="card">
-      <h2>1. Magnetic Distortion &amp; MagSafe / Case / Pencil Alert</h2>
-      <p><strong>EN</strong>: iPhone MagSafe accessories, magnetic iPad folios, Apple Pencil attachments, and magnetic watch bands can create severe localized fields (&gt; 65 μT or rapid σ jitter). When EG-01 triggers the distortion alert in the Flux subdial, remove magnetic accessories, step away from steel beams or speakers, and move gently in a figure-8 until nominal state restores.</p>
-      <p><strong>繁／簡中文</strong>：當「磁通 |B|」副錶盤亮紅並出現 MagSafe／磁吸殼／錶帶干擾提醒時，代表裝置周邊存在明顯磁性異常；取下磁吸配件並遠離鋼筋／馬達後待穩定視窗恢復 2 秒內即可自動回復正常狀態。</p>
-    </section>
+    <main id="main">
+      <section class="card">
+        <h2>1. Magnetic Distortion &amp; MagSafe / Case / Pencil Alert</h2>
+        <p><strong>EN</strong>: iPhone MagSafe accessories, magnetic iPad folios, Apple Pencil attachments, and magnetic watch bands can create strong localized fields (&gt; 65 μT or rapid fluctuation). When the magnetic field gauge turns red and displays a distortion alert, remove magnetic accessories, step away from steel beams or speakers, and move the device gently in a figure-8 until nominal state restores.</p>
+        <p lang="zh-Hant"><strong>繁／簡中文</strong>：當「磁場強度 |B|」指示亮紅並出現 MagSafe／磁吸殼／錶帶干擾提醒時，代表裝置周邊存在明顯磁性異常；取下磁吸配件並遠離鋼筋／電器後，輕晃校準約 2 秒即可自動恢復正常狀態。</p>
+      </section>
 
-    <section class="card">
-      <h2>2. Reference North Modes, Wi-Fi iPad &amp; Apple Watch</h2>
-      <ul>
-        <li><strong>Magnetic North</strong>: Works on iPhone, iPad, iPhone Duo, and Apple Watch with zero location permissions.</li>
-        <li><strong>True North (NOAA WMM2025, 2025–2029)</strong>: Computed offline via bundled <code>WMM.COF</code> using our 487-city catalog, custom RAM-only coordinate keypad, or optional When-In-Use CoreLocation.</li>
-        <li><strong>L · H · S Crown / Gearbox Mode</strong>: <code>L</code> = Live magnetometer, <code>H</code> = Frozen Hold measurement lock, <code>S</code> = Offline Manual Study (drag dial on iOS/Duo/iPad or rotate the Digital Crown on Apple Watch).</li>
-      </ul>
-    </section>
+      <section class="card">
+        <h2>2. Reference North Modes, Wi-Fi iPad &amp; Apple Watch</h2>
+        <ul>
+          <li><strong>Magnetic North</strong>: Works on iPhone, iPad, and Apple Watch with zero location permissions.</li>
+          <li><strong>Offline True North (NOAA WMM2025, 2025–2029)</strong>: Computed locally using the built-in 487-city catalog, temporary RAM-only coordinate keypad, or optional When-In-Use location.</li>
+          <li><strong>Live / Hold / Manual Study Mode</strong>: Live reads the magnetometer continuously; Hold locks the current measurement; Manual Study lets you drag the dial or step by ±0.1° / ±1.0° (or rotate the Apple Watch Digital Crown).</li>
+        </ul>
+      </section>
 
-    <section class="card">
-      <h2>3. Pure-Vector PDF Missing-Glyph Recovery</h2>
-      <p>Exported A4 PDFs convert bundled SIL OFL 1.1 fonts (<code>Noto Serif</code>, <code>Noto Serif CJK</code>, <code>IBM Plex Mono</code>) directly into vector paths so zero OS fonts are required on any reader. If an observer note contains unsupported glyphs (e.g., color Emoji), EG-01 lets you (1) replace unsupported fragments with <code>[?]</code>, (2) omit the note from PDF, or (3) cancel to edit.</p>
-    </section>
+      <section class="card">
+        <h2>3. Pure-Vector PDF Exports &amp; Unsupported Emoji Recovery</h2>
+        <p>Exported A4 PDFs convert bundled open-source fonts directly into vector outlines so every reader displays sharp classical characters without requiring installed OS fonts. If a personal note contains unsupported characters (such as color Emoji), you can choose to replace unsupported symbols with <code>[?]</code>, omit the note from the PDF, or cancel and edit.</p>
+      </section>
 
-    <section class="card">
-      <h2>4. Purchases, Refunds &amp; Legal</h2>
-      <ul>
-        <li><strong>Billing &amp; Refunds</strong>: Managed by Apple at <a href="https://reportaproblem.apple.com/">https://reportaproblem.apple.com/</a>.</li>
-        <li><strong>License</strong>: Standard Apple <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a>.</li>
-        <li><strong>Machine-Readable Contract</strong>: <a href="./agent-manifest.json">agent-manifest.json</a></li>
-      </ul>
-    </section>
+      <section class="card">
+        <h2>4. Purchases, Refunds &amp; Legal</h2>
+        <ul>
+          <li><strong>Billing &amp; Refunds</strong>: Managed directly by Apple at <a href="https://reportaproblem.apple.com/">https://reportaproblem.apple.com/</a>.</li>
+          <li><strong>License</strong>: Standard Apple <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a>.</li>
+          <li><strong>Machine-Readable Specification</strong>: <a href="./agent-manifest.json">agent-manifest.json</a> · <a href="./llms.txt">llms.txt</a></li>
+        </ul>
+      </section>
+    </main>
 
     <footer>
-      <p><a href="./index.html">Home</a> · <a href="./privacy.html">Privacy</a> · <a href="./samples/eg01-golden-vectors-summary.json">Golden Vectors Summary</a></p>
+      <p>© 2026 RedRock · Shanxi Youqibing E Commerce Co., Ltd. · <a href="./index.html">Home</a> · <a href="./privacy.html">Privacy</a> · <a href="./samples/eg01-golden-vectors-summary.json">Golden Vectors Summary</a></p>
     </footer>
   </div>
 </body>

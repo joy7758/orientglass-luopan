@@ -3,46 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — RedRock Luopan (紅岩・精密羅盤)</title>
+  <title>Privacy Policy (Zero Data Collected) — Feng Shui Compass · Luopan 18</title>
+  <meta name="description" content="RedRock Luopan collects zero personal data, analytics, ads, or location history. Works 100% offline on iPhone, iPad, and Apple Watch with RAM-only optional coordinates.">
+  <meta name="apple-itunes-app" content="app-id=6843887528">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#08090c">
+  <link rel="canonical" href="https://joy7758.github.io/orientglass-luopan/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RedRock Luopan">
+  <meta property="og:title" content="Privacy Policy — Feng Shui Compass · Luopan 18">
+  <meta property="og:description" content="Data Not Collected: zero analytics, zero ad SDKs, zero accounts, zero cloud servers, and zero GPS metadata in exports.">
+  <meta property="og:url" content="https://joy7758.github.io/orientglass-luopan/privacy.html">
+  <meta property="og:image" content="https://joy7758.github.io/orientglass-luopan/assets/og-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy — Feng Shui Compass · Luopan 18">
+  <meta name="twitter:description" content="100% offline, zero data collected privacy policy for RedRock Luopan.">
+  <meta name="twitter:image" content="https://joy7758.github.io/orientglass-luopan/assets/og-en.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
   <link rel="stylesheet" href="./styles.css">
   <link rel="alternate" type="application/json" href="./agent-manifest.json">
+  <link rel="alternate" type="text/plain" href="./llms.txt">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <div class="wrap">
-    <div class="eyebrow">REDROCK · CALIBRE EG-01 · PRIVACY MANIFESTO</div>
-    <div class="banner">
-      <strong>Privacy Summary: DATA NOT COLLECTED</strong> · <a href="./index.html">Home</a> · <a href="./support.html">Support</a> · <a href="./agent-manifest.json">Manifest</a>
-    </div>
-
+    <nav class="lang-bar" aria-label="Language">
+      <a href="./index.html" hreflang="en">English</a>
+      <a href="./zh-hant/index.html" hreflang="zh-Hant">繁體中文</a>
+      <a href="./vi/index.html" hreflang="vi">Tiếng Việt</a>
+      <a href="./zh-hans/index.html" hreflang="zh-Hans">简体中文</a>
+      <a href="./ja/index.html" hreflang="ja">日本語</a>
+      <a href="./ko/index.html" hreflang="ko">한국어</a>
+    </nav>
     <header>
-      <h1>Privacy Policy — RedRock Luopan (紅岩・精密羅盤)</h1>
-      <p>Effective for RedRock Luopan v1.0.1+ (<code>cn.chunfu.orientglass.luopan</code> &amp; <code>watchkitapp</code> companion on iOS / iPadOS 17.0+ &amp; watchOS 10.0+ across 6 locales: English, 繁體中文, 简体中文, 日本語, 한국어, Tiếng Việt). Zero analytics, zero ad SDKs, zero accounts, zero cloud servers.</p>
+      <div class="eyebrow">REDROCK LUOPAN · PRIVACY POLICY · DATA NOT COLLECTED</div>
+      <h1>Privacy Policy — Feng Shui Compass · Luopan 18</h1>
+      <p>Effective for RedRock Luopan v1.0.2+ on iPhone, iPad (iOS/iPadOS 17.0+), and Apple Watch (watchOS 10.0+) across all 6 languages. We do not collect, transmit, sell, or store any personal data.</p>
+      <nav class="actions" aria-label="Primary">
+        <a class="pill primary" href="https://apps.apple.com/app/id6843887528">Download on App Store</a>
+        <a class="pill" href="./index.html">Product Overview</a>
+        <a class="pill" href="./support.html">Support</a>
+        <a class="pill" href="./agent-manifest.json">AI Manifest (JSON)</a>
+        <a class="pill" href="./llms.txt">llms.txt</a>
+      </nav>
     </header>
 
-    <section class="card">
-      <h2>1. Data Collection Declaration</h2>
-      <p>RedRock Luopan (iPhone, iPhone Duo, iPad, and Apple Watch) collects <strong>no personal data, usage telemetry, identifiers, diagnostics, or location history</strong> (<code>target_app_store_privacy_label: DATA_NOT_COLLECTED</code>). Core compass, 18-ring lookup, Period 9 numeric matrix, glossary, WMM2025 geomagnetic table, and JPL DE440 solar ephemeris execute 100% locally on device with zero network requests.</p>
-    </section>
+    <main id="main">
+      <section class="card">
+        <h2>1. Zero Data Collection Summary</h2>
+        <p>RedRock Luopan collects <strong>no personal data, usage analytics, advertising identifiers, crash telemetry, or location history</strong>. Every core feature — the 18-ring Luopan dial, Period 9 numeric table, offline glossary, geomagnetic True North calculation, solar azimuth, and exports — runs 100% locally on your device with zero accounts and zero cloud servers.</p>
+      </section>
 
-    <section class="card">
-      <h2>2. Optional When-In-Use Location &amp; RAM-Only Coordinates</h2>
-      <ul>
-        <li>Location permission (<code>NSLocationWhenInUseUsageDescription</code>) is strictly <strong>optional</strong>. When denied or unavailable (Wi-Fi iPads), all compass readings, offline city lookups, manual declination, and Manual Study Mode operate fully.</li>
-        <li>Optional coordinates stay strictly inside volatile memory (<code>EphemeralCoordinateContext</code>) solely to evaluate NOAA WMM2025 magnetic declination and solar azimuth.</li>
-        <li>RAM coordinates are automatically wiped whenever the app enters the background (<code>scenePhase == .background</code>) or when you tap Wipe RAM, and are <strong>never</strong> written to disk, device backups, JSON/CSV archives, PDF reports, or PNG image EXIF/tEXt chunks.</li>
-      </ul>
-    </section>
+      <section class="card">
+        <h2>2. Optional Location &amp; Temporary Memory Protection</h2>
+        <ul>
+          <li><strong>Location is strictly optional</strong>: If you deny location access or use a Wi-Fi-only iPad, every compass mode, offline 487-city True North lookup, manual declination setting, and Manual Study mode continues working fully.</li>
+          <li><strong>Temporary memory only</strong>: Any optional location or manually entered coordinate is held solely in temporary memory to calculate local magnetic declination and solar direction.</li>
+          <li><strong>Automatic wipe &amp; zero export leakage</strong>: Temporary coordinates are erased immediately whenever you leave the app or tap Clear, and are <strong>never</strong> written to device storage, backups, JSON/CSV archives, PDF reports, or PNG image EXIF metadata.</li>
+        </ul>
+      </section>
 
-    <section class="card">
-      <h2>3. System APIs &amp; Third-Party Access (Apple TN3183 &amp; Photos)</h2>
-      <ul>
-        <li>Both iOS/iPadOS and watchOS <code>PrivacyInfo.xcprivacy</code> files declare zero tracking domains, zero collected data types, and zero TN3183 Required Reason APIs (<code>UserDefaults</code> is not used).</li>
-        <li>Exports use system <code>ShareLink</code> initiated solely by you. Zero Photo Library (<code>PHPhotoLibrary</code>), Camera, Contacts, Microphone, or Always Location permissions are requested.</li>
-      </ul>
-    </section>
+      <section class="card">
+        <h2>3. Minimal Device Permissions &amp; Clean Exports</h2>
+        <p>Exports use the native Apple share sheet initiated solely by you. The app never requests Photo Library, Camera, Contacts, Microphone, or Always-On Location permissions.</p>
+        <details>
+          <summary>Apple Privacy Manifest &amp; Technical Verification Details</summary>
+          <p>Bundle identifiers: <code>cn.chunfu.orientglass.luopan</code> (iOS/iPadOS) and <code>cn.chunfu.orientglass.luopan.watchkitapp</code> (watchOS). App Store Privacy Label: <code>DATA_NOT_COLLECTED</code>. Both platform <code>PrivacyInfo.xcprivacy</code> manifests declare zero tracking domains, zero collected data types, and zero Apple TN3183 Required Reason APIs (<code>UserDefaults</code> is not used). Optional <code>NSLocationWhenInUseUsageDescription</code> coordinates stay strictly inside volatile memory (<code>EphemeralCoordinateContext</code>) and clear on <code>scenePhase == .background</code>. Exports use system <code>ShareLink</code> with zero <code>PHPhotoLibrary</code> access.</p>
+        </details>
+      </section>
+    </main>
 
     <footer>
-      <p>© 2026 RedRock · Shanxi Youqibing E-Commerce Co., Ltd. · <a href="./index.html">Back to Overview</a> · <a href="./agent-manifest.json">agent-manifest.json</a></p>
+      <p>© 2026 RedRock · Shanxi Youqibing E Commerce Co., Ltd. · <a href="./index.html">Back to Overview</a> · <a href="./support.html">Support</a> · <a href="./agent-manifest.json">agent-manifest.json</a> · <a href="./llms.txt">llms.txt</a></p>
     </footer>
   </div>
 </body>
