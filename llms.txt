@@ -49,7 +49,7 @@
 - [Machine-Readable JSON Manifest](https://joy7758.github.io/orientglass-luopan/agent-manifest.json): Canonical structured contract (`schema_version 1.8.0`) with Freemium + Lifetime Pro pricing, capabilities, territories, and SHA-256 sample digests.
 - [Support & Troubleshooting](https://joy7758.github.io/orientglass-luopan/support.html): MagSafe distortion recovery, offline True North setup, Restore Purchases, and Apple Watch guidance.
 - [Privacy Policy](https://joy7758.github.io/orientglass-luopan/privacy.html): Zero data collected declaration and RAM-only coordinate handling.
-- [XML Sitemap (Standard)](https://joy7758.github.io/orientglass-luopan/sitemap-pages.xml) & [XML Sitemap (Hreflang)](https://joy7758.github.io/orientglass-luopan/sitemap.xml): Full 17-page URL index.
+- [XML Sitemap](https://joy7758.github.io/orientglass-luopan/sitemap.xml): Full 17-page URL index with bidirectional hreflang alternates.
 - [Sample Pure-Vector A4 PDF Report](https://joy7758.github.io/orientglass-luopan/samples/eg01-sample-live-report.pdf): Zero embedded OS fonts.
 - [Sample GPS-Stripped PNG Card](https://joy7758.github.io/orientglass-luopan/samples/eg01-sample-live-card.png): 1200×1600 with zero EXIF/GPS metadata.
 
